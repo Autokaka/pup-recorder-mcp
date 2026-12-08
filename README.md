@@ -34,7 +34,6 @@ outFiles        string[]  ["out/html.mp4", "out/html.webm"]
                                      extension (.mp4/.webm) selects encoder
 withAudio       boolean   false      capture and encode audio
 deterministic   boolean   false      render by frame rather than recording
-useInnerProxy   boolean   false      bilibili inner proxy for resource access
 disableGpu      boolean   false      slower, more stable
 disableHwCodec  boolean   false      force software x265 over NVENC/VideoToolbox
 windowTolerant  boolean   false      fall back to dom-ready if warmup times out
@@ -50,7 +49,6 @@ Returns `{ options, written, outFiles, blank, jank, screenshots }`.
 
 ```
 PUP_LOG_LEVEL        0-3
-PUP_USE_INNER_PROXY  1=on
 PUP_DISABLE_GPU      1=on
 PUP_DETERMINISTIC    1=on
 ```
