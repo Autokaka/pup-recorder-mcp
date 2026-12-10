@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "latest",
-    "pup-recorder": "workspace:*",
+    "pup-recorder": "0.9.2",
     "zod": "latest"
   },
   "scripts": {
